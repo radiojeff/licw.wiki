@@ -16,6 +16,21 @@ In other words, for the single hour of the lession (1-6) all three
 methods are used with the three letters being introduced in that
 specific lesson.
 
+# A Lesson Framework
+
+Regardless of the letters to introduce in the particular Lesson, the structure of each Lesson has this framework below.
+
+The key is to keep it light and quick (meaning -- less talk about theory and more opportunity to engage with the
+students -- give them maximum amount of time **at the helm** to:
+
+1.  Recognize (via Koch Method)
+2.  *Send* via Code Talking
+3.  Mix it up -- to show Familiarity
+
+Getting each student ample time at the **virtual radio so to speak** is the key. 
+
+## Parts of the Lesson
+
 The hour long class has at the core three sections of material to cover.
 
 * The Lesson uses the [Koch Method](Koch)
