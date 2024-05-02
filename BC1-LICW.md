@@ -58,7 +58,7 @@ more only if any of the students remark they need to hear the letter again, to s
     *  Recommend that the listener (the student) strive towards recognizing the **sound** of the letter rather than try to "count dits and dahs".   
     *  Ask if there are any follow up questions about that?
     *  Ask them a fun question -- how many two or three letter words can they come up with the letters they know so far?
-    *  If any can, then ask them to **Code Talk* them with the class!
+    *  If any can, then ask them to *Code Talk* them with the class!
 
 11. Begin the last round of the exercize for Character Familiarization.
     *  The instructor will ask, at random **by name** to a student with the question *Are you ready to recognize and Code Talk some letters?*  -- and
