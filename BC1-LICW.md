@@ -176,7 +176,7 @@ The routine is virtually the same for each of the Lessons.  See the itemized lis
 
 For each session the instructor will mix the methods.
 
-THe instrutor will either SEND the Morse code signal for a letter
+Te instrutor will either SEND the Morse code signal for a letter
 (the Koch method of recognition)
 
 And/Or, the instructor will ask *send the letter ...* and the
@@ -186,7 +186,7 @@ The goal is that the student can recognize the Morse Code
 sound of the letter (and mark the "dot" on the page when
 that letter is recognized).
 
-And, the goal is to "send" the letter with the Code Talk method
+And, the goal is to **send** the letter *with the Code Talk method*
 when the instructor asks for a letter (among the three letters
 introduced in the Lesson).
 
