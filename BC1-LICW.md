@@ -126,9 +126,9 @@ The instructor will say "Send the letter `R`"
 The student will say outloud
 
 ```
-dah
 dit
 dah
+dit
 ```
 The instructor will only ask for letters that the student has been
 made aware of so far through the six lessons of the BC-1 course.
