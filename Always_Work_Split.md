@@ -31,7 +31,7 @@ Refer to the diagram below
 * You set your TX frequency based on where you **know** the DX is listening.
 * The DX station keeps their TX frequency fixed for the session.
 
-![Working Split Schematic](split-schematic.png)
+![Working Split Schematic](split-schematic2.png)
 
 
 ## Manual Hints
