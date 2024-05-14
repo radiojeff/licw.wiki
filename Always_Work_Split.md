@@ -18,9 +18,7 @@
 * Working Split is critical for working DX.  If you fail to work Split for DX everyone listening will know it because you will be transmitting on the DX transmit frequency -- and that is where everyone is listening.
 
 
-![warning](warning.png)
-
-**Do not Transmit on the DX TX frequency**
+![warning](warning.png) **Do not Transmit on the DX TX frequency**
 
 ## Exceptions
 

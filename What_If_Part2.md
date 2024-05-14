@@ -35,14 +35,10 @@ They sent `BRS` because that was the portion of the call that was corrected.  Th
 
 If the DX station replies with a non-report before sending `TU` it will most often be due to a corrected callsign.
 
-![caution](caution.png)
-
-The DX station realized their mistake ONLY because you re-sent your call.  When DX hears a call again, the message to them is: "Something is wrong, you copied it incorrectly."  Whenever DX hears your call again it always makes them second guess what they copied.   Only repeat your call if you are **sure** they didn't copy it right.  Make sure you're the one who sent it right and YOU copied them sending your call back correctly.
+![caution](caution.png) The DX station realized their mistake ONLY because you re-sent your call.  When DX hears a call again, the message to them is: "Something is wrong, you copied it incorrectly."  Whenever DX hears your call again it always makes them second guess what they copied.   Only repeat your call if you are **sure** they didn't copy it right.  Make sure you're the one who sent it right and YOU copied them sending your call back correctly.
 
 
-![caution](caution.png)
-
-After you send your callsign, if you **send it again** for any reason the first instinct of the DX will be to think that they copied it wrong.  So, if you hear them come back to you with your callsign correctly, **please do not re-send your callsign**.
+![caution](caution.png) After you send your callsign, if you **send it again** for any reason the first instinct of the DX will be to think that they copied it wrong.  So, if you hear them come back to you with your callsign correctly, **please do not re-send your callsign**.
 
 ![dx-island](island.png)
 
