@@ -76,4 +76,4 @@ Every page has at most three icons at the top and bottom.
 
 ![dx-island](island.png)
 
-[<img src="right.png">](The_DXer)
+[<img alt="Continue" src="right.png">](The_DXer)
