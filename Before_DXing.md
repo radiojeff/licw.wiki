@@ -15,6 +15,14 @@
 * You **must be able to recognize your own call sign.**
 * The sound of `5NN`  and `TU` are distinctive.  You'll get the knack of it soon.
 
+Here is an example of where to set the *File* contents of the hypothetical DX station calling CQ, and answering your call sign.
+
+The thing to notice is the speed (highlighted).  Replace my callsign with your callsign.
+
+![Setting the file for DX QSO in MPP](set-file-cq-dx-qso1.png)
+
+
+The following pages will explain the format of the QSO.
 
 ## Sending Practice
 
