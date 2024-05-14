@@ -31,9 +31,6 @@ They are only sending what *you need to know*
 
 They heard you.  They **copied your call** because you heard them **send your call**.  The `5NN` is a marker. It's a report, true, but it's a distinctive sound that gives you a polite report AND it indicates they are done transmitting -- all at the same time.
 
-
-*POP QUIZ 3:  How should you respond to this?*
-
 ![dx-island](island.png)
 
 [<img src="left.png">](DX_QSO_Explained_Part2)

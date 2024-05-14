@@ -39,8 +39,6 @@ of DX operator is least of the issue, but it is possible)
 4.  The pile up is very large and many stations are QRM'ing each other so the DX station is only able to get partial calls.
 5.  The DX station asked only for `EU` or `NA` or `JA` etc.. and for some reason many are NOT following the code of conduct causing QRM on the stations that the DX wants to work.   (Are North American's QRM'ing the EU stations?)
 
-*POP QUIZ 2:  Should **you** send a reminder to the DX Transmit Frequency to help people "EU EU EU" if the DX wants only EU?*
-
 
 ![dx-island](island.png)
 

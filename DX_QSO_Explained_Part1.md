@@ -30,8 +30,6 @@ listening up the band.
 Their listening frequency is somewhere **above** where they are transmitting.
 Your job is to transmit on a frequency where **they are listening**.
 
-*POP QUIZ 1:  Where should you set your TX frequency?*
-
 ![dx-island](island.png)
 
 [<img src="left.png">](The_DX_QSO)

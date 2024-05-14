@@ -40,8 +40,6 @@ Just give them the response that acknowledges that they copied your call sign ri
 
 The `5NN` and `TU` are just markers to acknowledge to the DX -- *Everything is OK with this QSO, thank you*
 
-*POP QUIZ 4:  What should you send if they did NOT copy YOUR callsign correctly?*
-
 ![dx-island](island.png)
 
 [<img src="left.png">](DX_QSO_Explained_Part3)

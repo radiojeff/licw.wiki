@@ -44,13 +44,30 @@ If the intent of the DX station is to chat with you (because **you called CQ DX*
 
 `GL ES GD DX 73`
 
-## Answers to Pop Quiz
+## Questions to Discuss
 
-1. Transmit where the DX IS **Listening**  They are working SPLIT and that means they are **not** listening where they are transmitting.
-2. No.  Don't be a band-cop. Do not offer advice or correction.  It starts to multiply and then you have band-cops going after band-cops and the whole situation becomes chaotic.
-3. `5NN TU`  that is all that you send **after** the DX Calls you.
-4. If the DX mis-copied your call **or** you think they don't have it right, then the most you send is: `YOURCALL 5NN TU`  The DX will respond with *YOUR CALL* and *TU* to indicate they have corrected the log.  The QSO is over.  Do not send `TU` in response.  The QSO is already over.
+Some of these questions have simple concrete answers.  Some of these questions
+do not have simple answers other than *it depends.*
 
+Talk with the Instructor for the class about these questions.  When asked 
+give your best try to answer them:
+
+1. *What is the DX Code of Conduct?*
+2. There is a DX station transmitting on 14.030 Mhz.  They call `CQ ... UP 2` *Where should you set your TX frequency?*
+3. While listening to a DX station calling CQ and working stations, it appears that the stations replying to the DX station are transmitting up the band and not on the DX frequency.  But, once in a while another station sends their call on the same frequency of the DX station.  *Should you send a friendly reminder `UP UP` on the DX TX frequency to help them understand the DX is working Split?*
+4.  At another time, A DX station replied to your call sign, but they got it wrong. Instead of sending you `W7BRS 5NN` (the correct call you sent), the DX station sent `W7BRH 5NN`.  *Pretend you are the `W7BRS` station.  How do you respond to that scenario. What do you send?*
+5.  Same question, although this time you corrected them with `W7BRS 5NN TU`, when the DX station confirmed the broken call they still sent `W7BRH TU`.  You think they got it wrong **twice**.  *How do you respond to that?*
+6.  A DX station is calling CQ.  You send your call sign and they respond to you.  The DX station tells you their first name, and the kind of antenna they are using.   *After you copy this it is your turn, should you send your name and other miscellaneous details?*
+7.  You are calling `CQ DX` and after a few minutes a DX station sends their call sign.  *When you answer, should you tell them your name, QTH and other miscellaneous information?*
+8.  Suppose you called `CQ DX` and the DX station that answered your `CQ` is a very rare DX entity and for you an *All Time New One* (ATNO).  The QSO is almost over.  Before it over,  you check QRZ.com and their callsign is listed with a QSL address.  *Should you ask the DX station how to QSL?*
+9. Suppose you are **not** rare DX, but you are calling `CQ DX`.  *Should you work Split?*
+10. *Why is CW DX fun?*
+
+
+You are a **DX'er** if you work DX stations because you want to.  Good luck
+with your DX'ing!
+
+`TNX GL ES GD DX 73`
 
 ![dx-island](island.png)
 
