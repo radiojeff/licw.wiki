@@ -21,41 +21,41 @@ When the researchers gave the go-ahead, Thierry would work HF bands.
 I tried very much to work him on FT-8 but could not get through the
 swarm of stations calling, so I resorted to CW.  On 15 meters!
 
-![crop-qsl-back-FT8WW.png]
+![qsl](crop-qsl-back-FT8WW.png)
 
-![crop-qsl-crozet-ft8ww.png]
+![qsl](crop-qsl-crozet-ft8ww.png)
 
 ## In the Pacific
 
 **Austral Islands**
 
-![crop-qsl-back-TX5SPA.png]
+![qsl](crop-qsl-back-TX5SPA.png)
 
-![crop-qsl-austral-is-tx5spa.png]
+![qsl](crop-qsl-austral-is-tx5spa.png)
 
 **Tuvalu**
 
-![crop-qsl-back-T27A.png]
+![qsl](crop-qsl-back-T27A.png)
 
-![crop-qsl-t27a-tuvalu.png]
+![qsl](crop-qsl-t27a-tuvalu.png)
 
 **Starbuck Island**
 
-![crop-qsl-back-T32SI.png]
+![qsl](crop-qsl-back-T32SI.png)
 
-![crop-qsl-starbuck-is-T32SI.png]
+![qsl](crop-qsl-starbuck-is-T32SI.png)
 
 **Easter Island**
 
-![crop-qsl-back-XR0Y.png]
+![qsl](crop-qsl-back-XR0Y.png)
 
-![crop-qsl-easter-is-xr0y.png]
+![qsl](crop-qsl-easter-is-xr0y.png)
 
 **Solomon Islands**
 
 I worked H44WA on all their bands for CW. 160-10.
 
-![crop-qsl-solomon-is-h44wa.png]
+![qsl](crop-qsl-solomon-is-h44wa.png)
 
 
 ## Europe
@@ -68,11 +68,11 @@ long career in amateur radio.
 
 While he was on vacation, I worked him from Isle of Man
 
-![crop-qsl-isle-of-man-k4uee.png]
+![qsl](crop-qsl-isle-of-man-k4uee.png)
 
 **Malta**
 
-![crop-qsl-malta-9h1bt.png]
+![qsl](crop-qsl-malta-9h1bt.png)
 
 ## South America
 
@@ -93,26 +93,26 @@ difficult QSO to confirm.  But an ATNO.
 
 **Bolivia**
 
-![crop-qsl-back-CP4BT.png]
+![qsl](crop-qsl-back-CP4BT.png)
 
-![crop-qsl-cp4bt-bolivia.png]
+![qsl](crop-qsl-cp4bt-bolivia.png)
 
 ## Africa
 
 **Zambia**
 
-![crop-qsl-back-9J2BO.png]
+![qsl](crop-qsl-back-9J2BO.png)
 
-![crop-qsl-zambia-9j2bo.png]
+![qsl](crop-qsl-zambia-9j2bo.png)
 
 
 **Mayotte**
 
 (Off the Eastern coast of Africa between Mozambique)
 
-![crop-qsl-back-TO7RJ.png]
+![qsl](crop-qsl-back-TO7RJ.png)
 
-![crop-qsl-mayotte-is-to7rj.png]
+![qsl](crop-qsl-mayotte-is-to7rj.png)
 
 
 ## Even via Satellite
@@ -121,7 +121,7 @@ I used OSCAR-7 (AO-7) to work this Canadian station:
 
 **Canada via AO-7**
 
-![crop-qsl-canada-ao7-ve5swl.png]
+![qsl](crop-qsl-canada-ao7-ve5swl.png)
 
 
 ![dx-island](island.png)
