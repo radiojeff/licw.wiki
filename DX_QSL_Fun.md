@@ -21,41 +21,41 @@ When the researchers gave the go-ahead, Thierry would work HF bands.
 I tried very much to work him on FT-8 but could not get through the
 swarm of stations calling, so I resorted to CW.  On 15 meters!
 
-![qsl](crop-qsl-back-FT8WW.png)
+[<img width="640" src="crop-qsl-back-FT8WW.png">]()
 
-![qsl](crop-qsl-crozet-ft8ww.png)
+[<img width="640" src="crop-qsl-crozet-ft8ww.png">]()
 
 ## In the Pacific
 
 **Austral Islands**
 
-![qsl](crop-qsl-back-TX5SPA.png)
+[<img width="640" src="crop-qsl-back-TX5SPA.png">]()
 
-![qsl](crop-qsl-austral-is-tx5spa.png)
+[<img width="640" src="crop-qsl-austral-is-tx5spa.png">]()
 
 **Tuvalu**
 
-![qsl](crop-qsl-back-T27A.png)
+[<img width="640" src="crop-qsl-back-T27A.png">]()
 
-![qsl](crop-qsl-t27a-tuvalu.png)
+[<img width="640" src="crop-qsl-t27a-tuvalu.png">]()
 
 **Starbuck Island**
 
-![qsl](crop-qsl-back-T32SI.png)
+[<img width="640" src="crop-qsl-back-T32SI.png">]()
 
-![qsl](crop-qsl-starbuck-is-T32SI.png)
+[<img width="640" src="crop-qsl-starbuck-is-T32SI.png">]()
 
 **Easter Island**
 
-![qsl](crop-qsl-back-XR0Y.png)
+[<img width="640" src="crop-qsl-back-XR0Y.png">]()
 
-![qsl](crop-qsl-easter-is-xr0y.png)
+[<img width="640" src="crop-qsl-easter-is-xr0y.png">]()
 
 **Solomon Islands**
 
 I worked H44WA on all their bands for CW. 160-10.
 
-![qsl](crop-qsl-solomon-is-h44wa.png)
+[<img width="640" src="crop-qsl-solomon-is-h44wa.png">]()
 
 
 ## Europe
@@ -68,11 +68,11 @@ long career in amateur radio.
 
 While he was on vacation, I worked him from Isle of Man
 
-![qsl](crop-qsl-isle-of-man-k4uee.png)
+[<img width="640" src="crop-qsl-isle-of-man-k4uee.png">]()
 
 **Malta**
 
-![qsl](crop-qsl-malta-9h1bt.png)
+[<img width="640" src="crop-qsl-malta-9h1bt.png">]()
 
 ## South America
 
@@ -93,26 +93,26 @@ difficult QSO to confirm.  But an ATNO.
 
 **Bolivia**
 
-![qsl](crop-qsl-back-CP4BT.png)
+[<img width="640" src="crop-qsl-back-CP4BT.png">]()
 
-![qsl](crop-qsl-cp4bt-bolivia.png)
+[<img width="640" src="crop-qsl-cp4bt-bolivia.png">]()
 
 ## Africa
 
 **Zambia**
 
-![qsl](crop-qsl-back-9J2BO.png)
+[<img width="640" src="crop-qsl-back-9J2BO.png">]()
 
-![qsl](crop-qsl-zambia-9j2bo.png)
+[<img width="640" src="crop-qsl-zambia-9j2bo.png">]()
 
 
 **Mayotte**
 
 (Off the Eastern coast of Africa between Mozambique)
 
-![qsl](crop-qsl-back-TO7RJ.png)
+[<img width="640" src="crop-qsl-back-TO7RJ.png">]()
 
-![qsl](crop-qsl-mayotte-is-to7rj.png)
+[<img width="640" src="crop-qsl-mayotte-is-to7rj.png">]()
 
 
 ## Even via Satellite
@@ -121,7 +121,7 @@ I used OSCAR-7 (AO-7) to work this Canadian station:
 
 **Canada via AO-7**
 
-![qsl](crop-qsl-canada-ao7-ve5swl.png)
+[<img width="640" src="crop-qsl-canada-ao7-ve5swl.png">]()
 
 
 ![dx-island](island.png)
