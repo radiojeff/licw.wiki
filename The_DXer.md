@@ -16,7 +16,7 @@
 *  Big difference.  It's not that we *want* to be terse.  It's just that DX stations (especially ones working a pile-up) don't really have the time.
 *  There are other aspects that we cover in the Summary when you find yourself in a QSO with a DX and the QSO takes on a *rag-chew* style.  It's rare, but it can happen -- and it usually happens when **you are the one calling CQ**.
 
-* [Samples](DX_QSL_Fun.md) of QSL via CW
+* [Samples](DX_QSL_Fun) of QSL via CW
 
 As long as the DX is the station calling `CQ`, the rest of this process is recommended.
 
