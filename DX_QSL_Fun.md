@@ -2,6 +2,7 @@
 
 ![dx-island](island.png)
 
+[<img src="left.png">](The_DXer)
 [<img src="up.png">](DX_QSO)
 
 # Working DX via CW is fun
@@ -125,5 +126,6 @@ I used OSCAR-7 (AO-7) to work this Canadian station:
 
 ![dx-island](island.png)
 
+[<img src="left.png">](The_DXer)
 [<img src="up.png">](DX_QSO)
 
