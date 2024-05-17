@@ -5,4 +5,4 @@
 * [BC-3 LICW Material](BC3-LICW)
 
 
-* [DX QSO](DX_QSO)
+* [DX QSO](https://github.com/radiojeff/cwdx/wiki)
